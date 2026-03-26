@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Events</title>
+</head>
+<body>
+
+    <button id="btn">Click me</button>
+
+<script>
+    const btn = document.getElementById("btn");
+
+    btn.addEventListener('click', (event) => {
+        btn.textContent = 'Aana illa';
+        console.log('clicked');
+    });
+
+    btn.addEventListener('mouseover', (event) => {
+        btn.textContent = 'Oruvella irukumo';
+        console.log('hover');
+    });
+
+    btn.addEventListener('mouseout', (event) => {
+        btn.textContent = 'Irukku';
+        console.log('mouse out');
+    });
+</script>
+</body>
+</html>
